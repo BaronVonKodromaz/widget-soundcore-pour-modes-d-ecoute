@@ -1,0 +1,27 @@
+# State frame of a real Liberty 5 Pro (serial number and address anonymised), from
+# https://github.com/jspajic/soundbar-macos (Fixtures/state-fw05.54-normal-mode.hex)
+#
+# MIT License
+# 
+# Copyright (c) 2026 jspajic
+# 
+# Permission is hereby granted, free of charge, to any person obtaining a copy
+# of this software and associated documentation files (the "Software"), to deal
+# in the Software without restriction, including without limitation the rights
+# to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+# copies of the Software, and to permit persons to whom the Software is
+# furnished to do so, subject to the following conditions:
+# 
+# The above copyright notice and this permission notice shall be included in all
+# copies or substantial portions of the Software.
+# 
+# THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+# IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+# FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+# AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+# LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+# OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+# SOFTWARE.
+09 FF 00 00 01 01 01 56 01
+01 01 01 02 01 01 03 02 00 5F 04 02 00 61 05 05 30 35 2E 35 34 06 05 30 35 2E 35 34 07 11 31 32 30 33 30 30 30 30 30 30 30 30 30 30 30 30 00 08 02 00 5F 09 05 30 31 2E 35 34 0A 01 31 0B 02 02 00 0C 20 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0D 02 06 0F 0F 02 03 06 11 02 0F 0F 13 02 04 04 15 02 00 00 17 02 01 01 0E 02 06 0F 10 02 03 06 12 02 0F 0F 14 02 04 04 16 02 00 00 18 02 01 01 19 02 01 00 2A 01 01 1A 01 FF 1B 04 08 01 00 20 1C 01 01 23 5C 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 24 03 02 00 00 25 02 05 01 26 02 00 00 27 03 00 5A 00 29 06 00 00 00 00 00 00 2C 03 00 00 01 2E 01 67 30 01 02 31 01 00 32 02 00 00 33 06 00 00 00 00 00 00 34 01 00 35 01 00 36 02 01 01 44 01 00 3A 01 02 5C 02 00 00
+5C

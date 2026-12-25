@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Modes Liberty</string>
+    <string name="widget_wide">Modes Liberty 2×1</string>
+    <string name="widget_tall">Modes Liberty 1×2</string>
+    <string name="anc">Anti-bruit</string>
+    <string name="transparency">Transparence</string>
+</resources>

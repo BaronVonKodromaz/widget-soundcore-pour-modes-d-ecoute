@@ -1,0 +1,9 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:gravity="center" android:background="@drawable/cell_off" >
+    <ImageView android:id="@+id/icon" android:layout_width="26dp" android:layout_height="26dp" android:importantForAccessibility="no" />
+    <TextView android:id="@+id/label" android:layout_width="match_parent" android:layout_height="15dp" android:paddingStart="5dp" android:paddingEnd="5dp"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:autoSizeStepGranularity="0.5sp"
+        android:layout_marginTop="3dp" android:gravity="center" android:maxLines="1"
+        android:textColor="@color/off_fg" />
+</LinearLayout>

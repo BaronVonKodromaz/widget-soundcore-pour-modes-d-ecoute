@@ -1,0 +1,7 @@
+<resources>
+    <color name="bg">#1B1F27</color>
+    <color name="off_bg">#2C323E</color>
+    <color name="off_fg">#DDE3EE</color>
+    <color name="on_bg">#A9C7FF</color>
+    <color name="on_fg">#0B2F66</color>
+</resources>

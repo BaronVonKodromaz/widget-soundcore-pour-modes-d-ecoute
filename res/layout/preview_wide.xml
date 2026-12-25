@@ -1,0 +1,18 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:background="@drawable/bg" android:padding="5dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_margin="1dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/cell_on">
+        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/anc_on" />
+        <TextView android:layout_width="match_parent" android:layout_height="15dp" android:paddingStart="5dp" android:paddingEnd="5dp"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:autoSizeStepGranularity="0.5sp" android:layout_marginTop="3dp"
+            android:gravity="center" android:maxLines="1" android:textColor="@color/on_fg" android:text="@string/anc" />
+    </LinearLayout>
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1"
+        android:layout_margin="1dp" android:orientation="vertical" android:gravity="center" android:background="@drawable/cell_off">
+        <ImageView android:layout_width="26dp" android:layout_height="26dp" android:src="@drawable/tr_off" />
+        <TextView android:layout_width="match_parent" android:layout_height="15dp" android:paddingStart="5dp" android:paddingEnd="5dp"
+            android:autoSizeTextType="uniform" android:autoSizeMinTextSize="7sp" android:autoSizeMaxTextSize="10sp" android:autoSizeStepGranularity="0.5sp" android:layout_marginTop="3dp"
+            android:gravity="center" android:maxLines="1" android:textColor="@color/off_fg" android:text="@string/transparency" />
+    </LinearLayout>
+</LinearLayout>
